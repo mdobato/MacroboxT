@@ -30,7 +30,9 @@
 
 ![Schematic diagram](images/schematic.png)
 
-![Board](images/board.png)
+![Board](images/board-front.png)
+
+![Board](images/board-back.png)
 
 The complete Fritzing project is available at [Placa_rail_macro.fzz](../Placa_rail_macro.fzz).
 
