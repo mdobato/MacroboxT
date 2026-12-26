@@ -81,6 +81,7 @@ void ScreenMenu::SetEndingView()
 
 void ScreenMenu::SetEndedView()
 {
+    this->mode = RUN;
     this->view = END;
     this->end();
 }
